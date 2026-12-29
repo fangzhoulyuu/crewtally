@@ -2,7 +2,7 @@
 
 An interactive portfolio demo of a staffing coordination tool for warehouses. It shows how a coordinator turns agency emails into a daily roster, and how the design handles what goes wrong on the way: follow-up replies, duplicate emails, extra workers, dropouts and overlapping shifts.
 
-Best viewed on a desktop browser.
+Works on phones and computers.
 
 - All companies, people, phone numbers and emails are fictional.
 - Nothing is sent. The page makes no network requests, and changes stay in your own browser.
@@ -12,13 +12,13 @@ Best viewed on a desktop browser.
 
 The AI suggestions are simulated: every result was prepared in advance, and no AI service is connected. Two are wrong on purpose.
 
-The demo opens with five emails to try. You can also link straight to one:
+The demo opens with five scenarios to try. You can also link straight to one:
 
-1. `#tour/1`, a clear email. Six names are filled in. Check them and confirm once.
-2. `#tour/2`, an unclear email. "We're at 5 now" can mean two things, so you choose.
-3. `#tour/3`, a wrong number. The AI read a start time as a headcount. Business rules stop it.
-4. `#tour/4`, a wrong person. Every rule passes, but one person should stay. Only a careful reader catches it.
-5. `#tour/5`, an unreadable email. The AI makes no suggestion instead of guessing.
+1. `#tour/1`, confirm the roster. Six names are filled in. Check them and confirm once.
+2. `#tour/2`, clarify the headcount. "We're at 5 now" can mean two things, so you choose.
+3. `#tour/3`, check the start time. The AI read a start time as a headcount. Business rules stop it.
+4. `#tour/4`, verify who's leaving. Every rule passes, but one person should stay. Only a careful reader catches it.
+5. `#tour/5`, ask for missing details. The AI makes no suggestion instead of guessing.
 
 `#app` skips the guide and opens the full product.
 
